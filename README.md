@@ -51,7 +51,7 @@ across three University of Chakwal bus routes.
 
 ---
 
-### [NLP Threat Intelligence Classifier](./nlp-threat-classifier)
+### [NLP Threat Intelligence Classifier](https://github.com/Haider9786/nlp-threat-classifier)
 > Python | Scikit-learn | NLTK | TF-IDF | Streamlit
 
 ML classifier that processes threat intelligence text and categorises phishing
@@ -61,7 +61,7 @@ on threat feed triage. Deployable as a Streamlit app.
 
 ---
 
-### [Phishing Incident Response Playbook](./ir-playbook)
+### [Phishing Incident Response Playbook](https://github.com/Haider9786/ir-playbook)
 > Incident Response | SOC Operations | NIST Framework
 
 Structured, step-by-step playbook for responding to phishing incidents in a SOC
