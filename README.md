@@ -56,7 +56,7 @@ across three University of Chakwal bus routes.
 
 ML classifier that processes threat intelligence text and categorises phishing
 indicators, malicious content, and threat feed entries automatically. 96.6%
-accuracy. Built with direct SOC applicability — reduces manual analyst workload
+accuracy. Built with direct SOC applicability as it reduces manual analyst workload
 on threat feed triage. Deployable as a Streamlit app.
 
 ---
