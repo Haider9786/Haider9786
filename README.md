@@ -7,7 +7,7 @@ Open to SOC roles, Blue Team internships, and AI/LLM engineering positions
 
 ## About Me
 
-I am a fresh IT graduate who operates at the intersection of two fields that are rapidly converging: defensive security and applied AI engineering. On the security side, I run a live Wazuh SIEM home lab where I simulate real attack techniques, triage alerts, and map detections to MITRE ATT&CK. On the AI side, I build and deploy production-grade systems that use LLMs, agents, and evaluation pipelines to solve real problems — not just notebooks.
+I am a fresh IT graduate who operates at the intersection of two fields that are rapidly converging: defensive security and applied AI engineering. On the security side, I run a live Wazuh SIEM home lab where I simulate real attack techniques, triage alerts, and map detections to MITRE ATT&CK. On the AI side, I build and deploy production-grade systems that use LLMs, agents, and evaluation pipelines to solve real problems not just notebooks.
 
 Everything on this GitHub is work I have actually built and can walk through line by line. No filler. No tutorial clones.
 
@@ -35,7 +35,7 @@ Python Automation API-first AI Deployment
 A fully operational SOC environment built from scratch. Covers SIEM deployment,
 live Windows agent connection, attack simulation, alert triage, and MITRE ATT&CK
 mapping. Includes real dashboard screenshots and documented investigation
-procedures — not a walkthrough, an actual working lab.
+procedures not a walkthrough, an actual working lab.
 
 ---
 
@@ -95,7 +95,8 @@ for escalation and containment. Based on NIST IR framework.
 |---|---|---|
 | CompTIA Security+ | CompTIA | In Progress |
 | TryHackMe SOC Level 1 | TryHackMe | In Progress |
-| Splunk Fundamentals 1 | Splunk | In Progress |
+| Splunk Fundamentals 1 | Splunk | Completed July 2026 |
+| Microsoft Azure AI Fundamentals (AI-900)  | Microsoft | Completed July 2026 |
 | Google Cybersecurity Certificate | Google | Completed June 2026 |
 | AI and Machine Learning | NAVTTC | Completed May 2026 |
 | Basics of Python | Unithena | Completed Feb 2026 |
