@@ -1,16 +1,29 @@
 # Shahab Haider Minhas
-
-**SOC Analyst (Tier 1) | Blue Team | Islamabad, Pakistan**
-
-BS Information Technology at University of Chakwal (2026) | IELTS Band 7.0 | Open to internships and SOC roles
+**SOC Analyst (Tier 1) | Full-Stack AI Developer | Islamabad, Pakistan**  
+BS Information Technology — University of Chakwal (2026) | IELTS Band 7.0  
+Open to SOC roles, Blue Team internships, and AI/LLM engineering positions
 
 ---
 
 ## About Me
 
-I am a fresh IT graduate focused on defensive security and SOC operations. I do not just study cybersecurity  I run it. My home lab has a live Wazuh SIEM deployment with a connected Windows 11 endpoint, where I simulate real attack techniques and investigate the detections myself. Everything in this GitHub is work I have actually done and can walk through in detail.
+I am a fresh IT graduate who operates at the intersection of two fields that are rapidly converging: defensive security and applied AI engineering. On the security side, I run a live Wazuh SIEM home lab where I simulate real attack techniques, triage alerts, and map detections to MITRE ATT&CK. On the AI side, I build and deploy production-grade systems that use LLMs, agents, and evaluation pipelines to solve real problems — not just notebooks.
 
-My background spans SIEM monitoring, threat detection, incident response, Python automation, and network security. I am currently working toward CompTIA Security+ and completing the TryHackMe SOC Level 1 path.
+Everything on this GitHub is work I have actually built and can walk through line by line. No filler. No tutorial clones.
+
+---
+
+## What I Do
+
+Security Operations AI Engineering
+───────────────────── ──────────────────────────
+SIEM Monitoring LLM Integration & Prompting
+Alert Triage & IR Agent Design & Orchestration
+Threat Detection RAG Pipelines
+MITRE ATT&CK Mapping Evals & Model Benchmarking
+Log Analysis Full-Stack AI Apps
+Python Automation API-first AI Deployment
+
 
 ---
 
@@ -19,21 +32,41 @@ My background spans SIEM monitoring, threat detection, incident response, Python
 ### [SOC Home Lab: Threat Detection and Incident Investigation](./soc-home-lab)
 > Wazuh SIEM | Kali Linux | Windows 11 | Sysmon | MITRE ATT&CK
 
-A fully operational SOC environment built from scratch. Covers SIEM deployment, live agent connection, attack simulation, alert triage, and MITRE ATT&CK mapping. Includes real dashboard screenshots and documented investigation procedures.
+A fully operational SOC environment built from scratch. Covers SIEM deployment,
+live Windows agent connection, attack simulation, alert triage, and MITRE ATT&CK
+mapping. Includes real dashboard screenshots and documented investigation
+procedures — not a walkthrough, an actual working lab.
+
+---
+
+### [AI-Based Campus Transit System](https://github.com/Haider9786/AI-Based-Campus-Transit)
+> React Native | Node.js | MongoDB | Google OR-Tools | K-Means | Python
+
+Full-stack production system built as Final Year Project. Integrates three AI
+modules: OR-Tools for Vehicle Routing Problem optimisation, K-Means clustering
+for smart bus stop recommendations, and a regression-based predictive maintenance
+model. Role-based mobile app, web admin dashboard, real-time GPS tracking, and
+automated payroll. 1,000+ student dataset generated from real GPS coordinates
+across three University of Chakwal bus routes.
 
 ---
 
 ### [NLP Threat Intelligence Classifier](./nlp-threat-classifier)
 > Python | Scikit-learn | NLTK | TF-IDF | Streamlit
 
-A machine learning classifier that processes threat intelligence text and automatically categorises phishing indicators, malicious content, and threat feed entries. Built with direct SOC applicability — reduces manual analyst workload on threat feed triage.
+ML classifier that processes threat intelligence text and categorises phishing
+indicators, malicious content, and threat feed entries automatically. 96.6%
+accuracy. Built with direct SOC applicability — reduces manual analyst workload
+on threat feed triage. Deployable as a Streamlit app.
 
 ---
 
 ### [Phishing Incident Response Playbook](./ir-playbook)
 > Incident Response | SOC Operations | NIST Framework
 
-A structured, step-by-step playbook for responding to phishing incidents in a SOC environment. Covers detection through post-incident review with decision trees for escalation and containment.
+Structured, step-by-step playbook for responding to phishing incidents in a SOC
+environment. Covers detection through post-incident review with decision trees
+for escalation and containment. Based on NIST IR framework.
 
 ---
 
@@ -41,36 +74,52 @@ A structured, step-by-step playbook for responding to phishing incidents in a SO
 
 | Category | Tools and Technologies |
 |---|---|
-| SIEM and Log Management | Wazuh, Splunk (Fundamentals), ELK Stack, Windows Event Logs, Sysmon |
+| SIEM and Log Management | Wazuh, Splunk, ELK Stack, Windows Event Logs, Sysmon |
 | Threat Detection | MITRE ATT&CK, Alert Triage, Anomaly Detection, IDS/IPS |
-| Incident Response | IR Lifecycle, SOC Playbooks, Jira Ticketing, Post-Incident Reporting |
+| Incident Response | IR Lifecycle, SOC Playbooks, Jira, Post-Incident Reporting |
 | Network Security | Wireshark, Nmap, TCP/IP, DNS, HTTP/S, SMB, RDP, SSH |
 | EDR | Microsoft Defender for Endpoint (XDR) |
+| LLMs and AI Engineering | Prompt Engineering, RAG, LLM Evals, Agent Orchestration |
+| AI Frameworks | LangChain, OpenAI API, Anthropic API, Streamlit |
+| ML and Data | Python, Scikit-learn, Pandas, TF-IDF, K-Means, OR-Tools |
+| Full-Stack Development | React Native, React.js, Node.js, Express.js, MongoDB |
 | Operating Systems | Kali Linux, Ubuntu, Windows 10/11 |
-| Programming | Python, Bash, Git |
+| Programming | Python, TypeScript, JavaScript, Bash |
 | Security Tools | Burp Suite, Metasploit (Basic), VirusTotal, Shodan |
 
 ---
 
 ## Certifications
 
-| Certification | Status |
-|---|---|
-| CompTIA Security+ | In Progress |
-| TryHackMe SOC Level 1 | In Progress |
-| Splunk Fundamentals 1 | In Progress |
-| Google Cybersecurity Certificate | Completed june 2026 |
-| AI and Machine Learning(NAVTTC) | Completed May 2026 |
-| Basics of Python(Unithena) | Completed Feb 2026 |
-| IELTS Band 7.0(British Council) | Completed 2022 |
+| Certification | Issuer | Status |
+|---|---|---|
+| CompTIA Security+ | CompTIA | In Progress |
+| TryHackMe SOC Level 1 | TryHackMe | In Progress |
+| Splunk Fundamentals 1 | Splunk | In Progress |
+| Google Cybersecurity Certificate | Google | Completed June 2026 |
+| AI and Machine Learning | NAVTTC | Completed May 2026 |
+| Basics of Python | Unithena | Completed Feb 2026 |
+| IELTS Band 7.0 | British Council | Completed 2022 |
 
 ---
 
 ## Currently Working On
 
-- Completing Wazuh Windows agent connection and running live attack simulations
-- Building detection rules in Wazuh mapped to MITRE ATT&CK
-- TryHackMe SOC Level 1 path:active daily
+- Live attack simulations in Wazuh home lab with MITRE ATT&CK detection rule mapping
+- TryHackMe SOC Level 1 path — active daily
+- LLM agent projects using LangChain and the Anthropic API
+- Deploying AI-Based Campus Transit backend to production (Render + Vercel)
+- CompTIA Security+ exam preparation
+
+---
+
+## How I Think About These Two Fields
+
+Security and AI are not separate tracks anymore. LLMs are being deployed inside
+SOC tools for alert summarisation, triage assistance, and automated reporting.
+Threat actors are using AI to generate more convincing phishing at scale. The
+analysts who understand both sides will be significantly more effective than those
+who only know one. That is the position I am building toward.
 
 ---
 
@@ -78,5 +127,6 @@ A structured, step-by-step playbook for responding to phishing incidents in a SO
 
 - Email: haidershahab832@gmail.com
 - LinkedIn: [linkedin.com/in/shahab-haider](https://linkedin.com/in/shahab-haider)
+- GitHub: [github.com/Haider9786](https://github.com/Haider9786)
 - Location: Islamabad, Pakistan
-- Open to: SOC internships, Blue Team internships, remote security roles
+- Open to: SOC internships, Blue Team roles, AI engineering roles, remote positions
