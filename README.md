@@ -1,5 +1,5 @@
 # Shahab Haider Minhas
-**SOC Analyst (Tier 1) | Full-Stack AI Developer | Islamabad, Pakistan**  
+**Aspiring SOC Analyst | Applied AI/ML Engineer | Fresh IT Graduate | Islamabad**  
 BS Information Technology at University of Chakwal (2026) 
 Open to SOC roles, Blue Team internships, and AI/LLM engineering positions
 
