@@ -34,21 +34,29 @@ Everything on this GitHub is work I've actually built and can walk through line 
 
 Full-stack system built as my Final Year Project. Role-based mobile app, web admin dashboard, real-time GPS tracking, and automated payroll. Uses OR-Tools for route optimisation, K-Means for smart bus stop recommendations, and a predictive maintenance model. Built on a 1,000+ student dataset from real GPS coordinates across three University of Chakwal routes.
 
-### [PROJECT NAME: Admin Dashboard Template](LINK)
+### [PROJECT NAME: Admin Dashboard Template]
 > React.js
 
 Reusable admin dashboard template. *(One line on what it includes: auth, tables, charts, etc.)*
 
-### [PROJECT NAME: E-commerce Platform](LINK)
+### [PROJECT NAME: E-commerce Platform].
 > Node.js | Express | MongoDB, migrating to PHP
 
 Admin panel plus consumer storefront. *(One line on features.)*
 
-### [PROJECT NAME: HotelBid](LINK)
+### [PROJECT NAME: HotelBid].
 > Expo / React Native | Expo Router
 
 Hotel booking app with traveler and hotel roles. *(One line on features, like filters for price, rating, and amenities.)*
 
+## Client Work (private repos)
+
+### Restaurant Loyalty Platform: Bannu Gul
+> Laravel 12 | MySQL | React Native (Expo) | Next.js | Firebase
+
+Loyalty and rewards platform for a restaurant. Laravel API with an admin panel, a customer mobile app built with Expo, and a Next.js POS terminal for staff-entered orders with points and voucher redemption. I implemented push notifications through Firebase and set up API documentation so the client's own POS can integrate with the backend.
+
+*Source is private. Happy to walk through it on a call.*
 ---
 
 ## Security and AI Side Projects
