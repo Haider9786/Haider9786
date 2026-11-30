@@ -11,7 +11,7 @@ I build web apps, dashboards, and mobile apps, end to end: frontend, backend, da
 
 ## About Me
 
-I'm a full stack dev who likes shipping things that actually work. I've built a campus transit system with route optimisation, a restaurant loyalty platform with a mobile app and POS, and reusable admin dashboards. I also have a security background, so I tend to build things with that in mind.
+I'm a full stack dev who likes shipping things that actually work. I've built a campus transit system with route optimisation, an e-commerce platform with a Laravel API, a restaurant loyalty platform with a mobile app and POS, and reusable admin dashboards. I also have a security background, so I tend to build things with that in mind.
 
 Everything on this GitHub is work I've actually built and can walk through line by line. No filler. No tutorial clones.
 
@@ -23,7 +23,7 @@ Everything on this GitHub is work I've actually built and can walk through line 
 |---|---|---|---|
 | React.js | Node.js / Express | React Native / Expo | LLM integrations (OpenAI, Anthropic APIs) |
 | Next.js | PHP / Laravel | Expo Router | Python automation |
-| TypeScript | MongoDB / MySQL | Role-based apps | Security-minded development |
+| TypeScript | MongoDB / MySQL / PostgreSQL | Role-based apps | Security-minded development |
 
 ---
 
@@ -34,20 +34,27 @@ Everything on this GitHub is work I've actually built and can walk through line 
 
 Full-stack system built as my Final Year Project. Role-based mobile app, web admin dashboard, real-time GPS tracking, and automated payroll. Uses OR-Tools for route optimisation, K-Means for smart bus stop recommendations, and a predictive maintenance model. Built on a 1,000+ student dataset from real GPS coordinates across three University of Chakwal routes.
 
-### [PROJECT NAME: Admin Dashboard Template]
-> React.js
+---
 
-Reusable admin dashboard template. *(One line on what it includes: auth, tables, charts, etc.)*
+### Admin Dashboard Template
+> React | Tailwind CSS | Zustand | Recharts
 
-### [PROJECT NAME: E-commerce Platform].
-> Node.js | Express | MongoDB, migrating to PHP
+A reusable admin dashboard with full CRUD, charts, light/dark/system themes, skeleton loaders, a collapsible sidebar, a Ctrl+K command palette, and global search that pre-filters pages. Includes an e-commerce variant covering products, orders, categories, reviews, and notifications.
 
-Admin panel plus consumer storefront. *(One line on features.)*
+🔗 [Live demo](https://admin-dashboard-template-beige.vercel.app)
 
-### [PROJECT NAME: HotelBid].
-> Expo / React Native | Expo Router
+---
 
-Hotel booking app with traveler and hotel roles. *(One line on features, like filters for price, rating, and amenities.)*
+### ShopModern: E-commerce Platform
+> React | Laravel | MySQL / PostgreSQL | Sanctum | Docker
+
+Full e-commerce stack with a customer storefront, an admin dashboard, and a Laravel REST API. Covers product management with image uploads, checkout and order tracking, reviews with an approval flow, and notifications for customers and admins. Originally built on Node/Express/MongoDB and migrated to Laravel. Backend runs on Render, frontends on Vercel.
+
+🔗 [Storefront demo](https://shopmodern-storefront.vercel.app) · [Admin dashboard demo](https://admin-dashboard-template-beige.vercel.app)
+
+> The API sleeps on Render's free tier, so the first load can take up to a minute.
+
+---
 
 ## Client Work (private repos)
 
@@ -56,7 +63,13 @@ Hotel booking app with traveler and hotel roles. *(One line on features, like fi
 
 Loyalty and rewards platform for a restaurant. Laravel API with an admin panel, a customer mobile app built with Expo, and a Next.js POS terminal for staff-entered orders with points and voucher redemption. I implemented push notifications through Firebase and set up API documentation so the client's own POS can integrate with the backend.
 
-*Source is private. Happy to walk through it on a call.*
+### HotelBid: Hotel Booking App
+> React Native (Expo Router) | TypeScript | Redux
+
+Mobile hotel booking app with separate traveler and hotel roles and a bidding flow for stays. I worked on the traveler home screen, including search and filters by price, rating, amenities, and distance, plus UI polish across the app.
+
+*Both built at Enscyd Technologies. Source is private, but I'm happy to walk through either one on a call.*
+
 ---
 
 ## Security and AI Side Projects
@@ -79,7 +92,6 @@ Loyalty and rewards platform for a restaurant. Laravel API with an admin panel, 
 
 ## Currently Working On
 
-- Deploying AI-Based Campus Transit backend to production (Render + Vercel)
 - LLM-powered app experiments with LangChain and the Anthropic API
 - Taking on freelance projects
 
