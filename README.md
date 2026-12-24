@@ -1,82 +1,53 @@
-# Shahab Haider Minhas
+# Shahab Haider
 
-**BS IT graduate | Full-stack developer exploring applied ML & remote sensing | Islamabad**
+**BS IT Graduate | Full-Stack Developer & Applied ML | Islamabad, Pakistan**
 
-I build web apps, dashboards, and mobile apps, end to end: frontend, backend, database, deployment. BS Information Technology, University of Chakwal (2026).
+[LinkedIn](https://www.linkedin.com/in/shahab-haider/) · [haidershahab832@gmail.com](mailto:haidershahab832@gmail.com)
 
-**Open to freelance projects:** MVPs, admin dashboards, landing pages, e-commerce, mobile apps.
-📩 shahabhaider7@outlook.com
-
----
-
-## About Me
-
-I'm a full stack dev who likes shipping things that actually work. I've built a campus transit system with route optimisation, an e-commerce platform with a Laravel API, a restaurant loyalty platform with a mobile app and POS, and reusable admin dashboards. I also have a security background, so I tend to build things with that in mind.
-
-Everything on this GitHub is work I've actually built and can walk through line by line. No filler. No tutorial clones.
+I build web and mobile applications end to end and work on applied machine learning projects in computer vision, remote sensing, and NLP. BS in Information Technology, University of Chakwal (CGPA 3.28/4.00).
 
 ---
 
-## What I Build
+## Tech Stack
 
-| Frontend | Backend | Mobile | Also |
-|---|---|---|---|
-| React.js | Node.js / Express | React Native / Expo | LLM integrations (OpenAI, Anthropic APIs) |
-| Next.js | PHP / Laravel | Expo Router | Python automation |
-| TypeScript | MongoDB / MySQL / PostgreSQL | Role-based apps | Security-minded development |
+| Area | Tools |
+|---|---|
+| **ML & Data** | Python, PyTorch, scikit-learn, Pandas, NumPy, Google OR-Tools |
+| **Frontend & Mobile** | React, Next.js, TypeScript, Tailwind CSS, Zustand, React Native (Expo) |
+| **Backend & Databases** | PHP (Laravel), Node.js, Express, MySQL, PostgreSQL, MongoDB, Docker |
+| **Security** | Wazuh SIEM, Sysmon, MITRE ATT&CK |
 
 ---
 
-## Featured Projects
+## Selected Projects
+
+### [EuroSAT Land-Cover Classification](https://github.com/Haider9786/eurosat-land-classification)
+`Python` `PyTorch` `scikit-learn` `Sentinel-2`
+
+Controlled benchmark on 27,000 Sentinel-2 satellite patches (10 land-use classes), comparing a 32-feature spectral Random Forest baseline (91.34% accuracy) against pretrained ResNet18 models on RGB (98.71%) and all 13 spectral bands (98.91%), reported as 3-seed means. Includes `layer2` Grad-CAM error inspection on River/Highway confusions and an exact McNemar test on seed 42 (p = 0.1175).
 
 ### [AI-Based Campus Transit System](https://github.com/Haider9786/AI-Based-Campus-Transit)
-> React Native | Node.js | MongoDB | Google OR-Tools | K-Means | Python
+`React Native` `Node.js` `MongoDB` `Python` `Google OR-Tools` `K-Means`
 
-Full-stack system built as my Final Year Project. Role-based mobile app, web admin dashboard, real-time GPS tracking, and automated payroll. Uses OR-Tools for route optimisation, K-Means for smart bus stop recommendations, and a predictive maintenance model. Built on a 1,000+ student dataset from real GPS coordinates across three University of Chakwal routes.
+Final-year project built for University of Chakwal routes using a 1,000+ student GPS coordinate dataset. Combines a role-based mobile app, web admin dashboard, real-time GPS tracking, K-Means stop clustering, OR-Tools route optimization, and a regression model for predictive maintenance.
 
----
+### [NLP Threat Intelligence Classifier](https://github.com/Haider9786/nlp-threat-classifier)
+`Python` `scikit-learn` `NLTK` `TF-IDF` `Streamlit` `Docker`
 
-### Admin Dashboard Template
-> React | Tailwind CSS | Zustand | Recharts
+Binary phishing email classifier trained on 18,634 labeled emails with TF-IDF features and 5-fold GridSearchCV across Naive Bayes, Linear SVM, and Logistic Regression. Tuned Logistic Regression reached 96.75% test accuracy (0.97 weighted F1), packaged with a Streamlit demo and Docker setup.
 
-A reusable admin dashboard with full CRUD, charts, light/dark/system themes, skeleton loaders, a collapsible sidebar, a Ctrl+K command palette, and global search that pre-filters pages. Includes an e-commerce variant covering products, orders, categories, reviews, and notifications.
+### [ShopModern E-Commerce Platform](https://github.com/Haider9786/shopmodern-storefront) ([Backend](https://github.com/Haider9786/shopmodern-backend))
+`React` `Vite` `Zustand` `Tailwind CSS` `Laravel 12` `Sanctum` `Docker`
 
-🔗 [Live demo](https://admin-dashboard-template-beige.vercel.app)
-
----
-
-### ShopModern: E-commerce Platform
-> React | Laravel | MySQL / PostgreSQL | Sanctum | Docker
-
-Full e-commerce stack with a customer storefront, an admin dashboard, and a Laravel REST API. Covers product management with image uploads, checkout and order tracking, reviews with an approval flow, and notifications for customers and admins. Originally built on Node/Express/MongoDB and migrated to Laravel. Backend runs on Render, frontends on Vercel.
-
-🔗 [Storefront demo](https://shopmodern-storefront.vercel.app) · [Admin dashboard demo](https://admin-dashboard-template-beige.vercel.app)
-
-> The API sleeps on Render's free tier, so the first load can take up to a minute.
+Full-stack e-commerce storefront, admin dashboard, and Laravel 12 REST API covering product management, image uploads, checkout, order tracking, review moderation, and notifications.  
+Demos: [Storefront](https://shopmodern-storefront.vercel.app) · [Admin Dashboard](https://admin-dashboard-template-beige.vercel.app) *(API runs on Render free tier, so cold start takes ~1 min)*
 
 ---
 
-## Client Work (private repos)
+## Security & Other Projects
 
-### Restaurant Loyalty Platform: Bannu Gul
-> Laravel 12 | MySQL | React Native (Expo) | Next.js | Firebase
-
-Loyalty and rewards platform for a restaurant. Laravel API with an admin panel, a customer mobile app built with Expo, and a Next.js POS terminal for staff-entered orders with points and voucher redemption. I implemented push notifications through Firebase and set up API documentation so the client's own POS can integrate with the backend.
-
-### HotelBid: Hotel Booking App
-> React Native (Expo Router) | TypeScript | Redux
-
-Mobile hotel booking app with separate traveler and hotel roles and a bidding flow for stays. I worked on the traveler home screen, including search and filters by price, rating, amenities, and distance, plus UI polish across the app.
-
-*Both built at Enscyd Technologies. Source is private, but I'm happy to walk through either one on a call.*
-
----
-
-## Security and AI Side Projects
-
-- **[SOC Home Lab](./soc-home-lab):** Wazuh SIEM, Sysmon, and MITRE ATT&CK detection mapping on a live lab environment.
-- **[NLP Threat Intelligence Classifier](https://github.com/Haider9786/nlp-threat-classifier):** Python and scikit-learn classifier for threat feed text, 96.6% accuracy, deployable as a Streamlit app.
-- **[Phishing Incident Response Playbook](https://github.com/Haider9786/ir-playbook):** NIST-based IR playbook with escalation decision trees.
+- **[SOC Home Lab](https://github.com/Haider9786/soc-home-lab):** Wazuh SIEM and Sysmon lab on Windows 11 with live attack simulations and MITRE ATT&CK mapped detections.
+- **[Phishing Incident Response Playbook](https://github.com/Haider9786/ir-playbook):** NIST-aligned incident response playbook with triage steps and escalation decision trees.
 
 ---
 
@@ -86,20 +57,4 @@ Mobile hotel booking app with separate traveler and hotel roles and a bidding fl
 - Google Cybersecurity Certificate, 2026
 - Splunk Fundamentals 1, 2026
 - AI and Machine Learning (NAVTTC), 2026
-- IELTS Band 7.0, 2022
-
----
-
-## Currently Working On
-
-- LLM-powered app experiments with LangChain and the Anthropic API
-- Taking on freelance projects
-
----
-
-## Contact
-
-- Email: haidershahab832@gmail.com
-- LinkedIn: [linkedin.com/in/shahab-haider](https://linkedin.com/in/shahab-haider)
-- Location: Islamabad, Pakistan
-- Open to: freelance projects, remote work, junior full stack roles
+- IELTS Academic Band 7.0
