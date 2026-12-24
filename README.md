@@ -2,7 +2,7 @@
 
 **BS IT Graduate | Full-Stack Developer & Applied ML | Islamabad, Pakistan**
 
-[LinkedIn](https://www.linkedin.com/in/shahab-haider/) · [haidershahab832@gmail.com](mailto:haidershahab832@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shahab-haider/) · [shahabhaider7@outlook.com](mailto:shahabhaider7@outlook.com)
 
 I build web and mobile applications end to end and work on applied machine learning projects in computer vision, remote sensing, and NLP. BS in Information Technology, University of Chakwal (CGPA 3.28/4.00).
 
