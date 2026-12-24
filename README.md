@@ -1,11 +1,11 @@
 # Shahab Haider Minhas
 
-**Full Stack Developer | React, Node.js, PHP/Laravel, Expo | Islamabad, Pakistan**
+**BS IT graduate | Full-stack developer exploring applied ML & remote sensing | Islamabad**
 
 I build web apps, dashboards, and mobile apps, end to end: frontend, backend, database, deployment. BS Information Technology, University of Chakwal (2026).
 
 **Open to freelance projects:** MVPs, admin dashboards, landing pages, e-commerce, mobile apps.
-📩 haidershahab832@gmail.com
+📩 shahabhaider7@outlook.com
 
 ---
 
